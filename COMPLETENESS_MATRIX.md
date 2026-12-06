@@ -2,7 +2,7 @@
 
 AI Workforce Curriculum · Level 45 · [learning](https://github.com/ai-workforce-curriculum/ai-enablement-lead-learning) · [solutions](https://github.com/ai-workforce-curriculum/ai-enablement-lead-solutions)
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
 **Overall: 96%**
 
@@ -24,8 +24,8 @@ _Generated 2026-11-29 by `aicg org completeness`._
 | `mod-107-budget-roi-and-build-vs-buy-at-org-scope` | ✅ Complete | 40,507 | 6 | 5 | — | 5/5 |
 | `mod-108-industry-and-regulatory-flavours-of-enablement` | ✅ Complete | 41,298 | 8 | 5 | — | 5/5 |
 | `mod-109-ai-incident-response-and-enablement-side-rollback` | ✅ Complete | 41,233 | 7 | 4 | — | 4/4 |
-| `mod-110-commissioning-internal-ai-tools-and-custom-agents` | ✅ Complete | 24,447 | 6 | 4 | — | 4/4 |
-| `mod-111-ai-coe-operations-vendor-management-and-cross-functional-leadership` | ✅ Complete | 25,959 | 7 | 5 | — | 5/5 |
+| `mod-110-commissioning-internal-ai-tools-and-custom-agents` | ✅ Complete | 40,923 | 6 | 4 | — | 4/4 |
+| `mod-111-ai-coe-operations-vendor-management-and-cross-functional-leadership` | ✅ Complete | 43,970 | 7 | 5 | — | 5/5 |
 | `mod-112-career-positioning-and-the-next-step-on-the-ladder` | ✅ Complete | 27,351 | 6 | 4 | — | 4/4 |
 
 ## How this is calculated
